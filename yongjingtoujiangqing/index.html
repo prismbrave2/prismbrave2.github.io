@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龙迖影视_品牌影视制作公司_宣传片拍摄与短视频代运营</title>
+<meta name="description" content="龙迖影视是一站式品牌影像服务机构，专注企业宣传片拍摄、广告片制作、短视频代运营与纪录片创作，提供从策划到交付的全流程影像解决方案。">
+<meta name="keywords" content="龙迖影视,影视制作,宣传片拍摄,短视频代运营,广告片制作">
+<link rel="canonical" href="https://www.longda-film.example/">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#14425f;
+  --brand-light:#e6f1f8;
+  --accent:#e8792a;
+  --accent-soft:#fdece0;
+  --ink:#1a2430;
+  --ink-soft:#4a5a6a;
+  --line:#dbe4ec;
+  --bg:#f6f9fb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,66,95,.10);
+  --shadow-hover:0 14px 38px rgba(20,66,95,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.35rem;font-weight:800;color:var(--brand-deep);letter-spacing:1px}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .65rem;cursor:pointer;color:var(--brand-deep);font-size:1.1rem;
+}
+.main-nav ul{display:flex;align-items:center;gap:1.6rem}
+.main-nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;position:relative;transition:color .2s}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);
+  transition:width .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a.active{color:var(--brand)}
+.main-nav a:hover::after,.main-nav a:focus-visible::after,.main-nav a.active::after{width:100%}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;transition:background .2s,transform .2s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand-deep);transform:translateY(-1px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 55%,#2b7ea8 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,121,42,.35),transparent 42%),
+    radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 40%);
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.8rem}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4vw,2.85rem);line-height:1.3;font-weight:800;margin-bottom:1rem}
+.hero h1 span{color:#ffd7b3}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:34rem;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d06a1e;transform:translateY(-2px);box-shadow:0 8px 22px rgba(232,121,42,.4)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem}
+.hero-stats b{display:block;font-size:1.55rem;color:#ffd7b3;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.8)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.25)}
+.play-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;color:var(--brand-deep);
+  padding:.6rem .95rem;border-radius:12px;font-size:.85rem;font-weight:700;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.45rem;
+}
+.play-badge i{width:22px;height:22px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;font-style:normal;font-size:.6rem}
+
+/* ---------- Section base ---------- */
+section{padding:4rem 0}
+.sec-head{text-align:center;max-width:44rem;margin:0 auto 2.6rem}
+.sec-kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);color:var(--brand-deep);margin:.45rem 0 .8rem;font-weight:800}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.alt-bg{background:var(--white)}
+
+/* ---------- About / strengths ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text h2{font-size:clamp(1.45rem,2.6vw,1.95rem);color:var(--brand-deep);margin-bottom:1rem;font-weight:800}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem;font-size:.98rem}
+.pill-list{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+.pill-list li{
+  background:var(--brand-light);color:var(--brand-deep);padding:.35rem .9rem;
+  border-radius:999px;font-size:.85rem;font-weight:600;border:1px solid #cfe2ef;
+}
+.strength-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.6rem}
+.strength-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.strength-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcd8ea}
+.strength-icon{
+  width:46px;height:46px;border-radius:12px;background:var(--accent-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:1.3rem;margin-bottom:.85rem;font-weight:800;
+}
+.strength-card h3{font-size:1.03rem;color:var(--brand-deep);margin-bottom:.45rem}
+.strength-card p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- Filter + services ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.4rem 1.05rem;
+  border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;display:flex;align-items:center;margin:0 auto 1.2rem;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.6rem 1rem .6rem 2.3rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,139,.15);outline:none}
+.search-wrap .ico{position:absolute;left:.9rem;color:var(--ink-soft);font-size:.95rem}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.service-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.service-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.service-body{padding:1.15rem 1.2rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.service-body .badge{
+  align-self:flex-start;background:var(--brand-light);color:var(--brand);font-size:.75rem;
+  padding:.18rem .65rem;border-radius:999px;font-weight:700;margin-bottom:.6rem;
+}
+.service-body h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.5rem}
+.service-body p{font-size:.88rem;color:var(--ink-soft);flex:1;margin-bottom:1rem}
+.service-foot{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:var(--ink-soft)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.25rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.no-result{text-align:center;color:var(--ink-soft);padding:2rem 0;display:none;font-size:.95rem}
+
+/* ---------- Cases ---------- */
+.case-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.case-card{
+  position:relative;border-radius:var(--radius);overflow:hidden;background:#0f2c40;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.case-card img{aspect-ratio:4/5;object-fit:cover;width:100%;opacity:.88;transition:transform .4s,opacity .3s}
+.case-card:hover img{transform:scale(1.06);opacity:1}
+.case-info{
+  position:absolute;inset:auto 0 0 0;padding:1rem;color:#fff;
+  background:linear-gradient(to top,rgba(9,28,40,.95),rgba(9,28,40,.05));
+}
+.case-info h3{font-size:.98rem;margin-bottom:.2rem}
+.case-info span{font-size:.78rem;color:rgba(255,255,255,.78)}
+
+/* ---------- Process timeline ---------- */
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;position:relative}
+.timeline::before{
+  content:"";position:absolute;top:26px;left:8%;right:8%;height:2px;background:var(--line);z-index:0;
+}
+.step{position:relative;z-index:1;text-align:center}
+.step-dot{
+  width:54px;height:54px;margin:0 auto .85rem;border-radius:50%;background:#fff;border:3px solid var(--brand);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:1.05rem;
+  box-shadow:0 4px 14px rgba(31,95,139,.15);
+}
+.step h3{font-size:.98rem;color:var(--brand-deep);margin-bottom:.35rem}
+.step p{font-size:.83rem;color:var(--ink-soft)}
+
+/* ---------- Reviews / articles ---------- */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s,border-color .25s;
+}
+.article-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);border-color:#bcd8ea}
+.article-meta{font-size:.78rem;color:var(--accent);font-weight:700;margin-bottom:.45rem;letter-spacing:.5px}
+.article-card h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.55rem;line-height:1.5}
+.article-card p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.article-actions{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.art-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.art-btn:hover{border-color:var(--brand);color:var(--brand)}
+.art-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand);font-weight:700}
+.more-btn{
+  margin-top:.6rem;background:none;border:none;color:var(--brand);font-size:.85rem;font-weight:700;
+  cursor:pointer;align-self:flex-start;padding:.2rem 0;font-family:inherit;
+}
+.more-btn:hover{color:var(--accent)}
+.art-extra{display:none;margin-top:.75rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.86rem;color:var(--ink-soft)}
+.art-extra.open{display:block;animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.9rem;color:var(--ink-soft)}
+.faq-a p{padding:0 1.3rem 1.1rem}
+.faq-item.open .faq-a{max-height:260px}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin-bottom:.7rem;font-weight:800}
+.cta-band p{font-size:.95rem;color:rgba(255,255,255,.88)}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  padding:.7rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.9rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.72)}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.cta-form button{
+  padding:.75rem 1rem;border-radius:10px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.95rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.cta-form button:hover{background:#d06a1e}
+.form-msg{font-size:.82rem;color:#ffd7b3;min-height:1.1rem}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#12303f;color:#c6d6e1;padding:3rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer p{color:#9fb6c5;line-height:1.85}
+.footer-links li{margin-bottom:.5rem}
+.footer-links a{color:#9fb6c5;transition:color .2s}
+.footer-links a:hover{color:#ffd7b3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;text-align:center;
+  color:#89a3b4;font-size:.82rem;
+}
+
+/* ---------- Toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);
+  color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;display:grid;
+  place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:150;box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-deep)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-visual{order:-1;max-width:600px}
+  .strength-grid{grid-template-columns:repeat(2,1fr)}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .case-grid{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(3,1fr);row-gap:1.8rem}
+  .timeline::before{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow)}
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4%}
+  .main-nav a{display:block;padding:.8rem .2rem;border-bottom:1px solid var(--line)}
+  .main-nav a::after{display:none}
+  .header-cta{display:none}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .strength-grid{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:1fr}
+  .case-grid{grid-template-columns:1fr}
+  .article-list{grid-template-columns:1fr}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  section{padding:2.8rem 0}
+  .hero-stats{gap:1.1rem}
+  .play-badge{left:8px}
+}
+@media (max-width:480px){
+  .timeline{grid-template-columns:1fr}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="龙迖影视首页">
+      <span class="logo-mark">龙</span>龙迖影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#services">影像服务</a></li>
+        <li><a href="#cases">代表作品</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="header-cta">预约拍摄</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-tag">龙迖影视 · 品牌影像全案服务</span>
+        <h1 id="hero-title">用镜头讲清一个品牌，<span>让每一条影像都能被记住</span></h1>
+        <p>龙迖影视专注企业宣传片拍摄、广告片制作、短视频代运营与纪录片创作，以成熟的分镜策划、专业级摄制团队与稳定的后期交付，帮助品牌在注意力稀缺的时代建立清晰、可信、可传播的影像资产。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">查看影像服务</a>
+          <a href="#cases" class="btn btn-ghost">浏览代表作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12年</b><span>影像行业沉淀</span></div>
+          <div><b>860+</b><span>已交付项目</span></div>
+          <div><b>4K / 8K</b><span>支持制作规格</span></div>
+          <div><b>72小时</b><span>快剪版本响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80" alt="龙迖影视摄制团队在片场使用专业摄影机拍摄品牌宣传片" loading="eager" width="900" height="600">
+        <div class="play-badge"><i>▶</i> 正在拍摄：品牌形象片现场</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt-bg" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="龙迖影视导演与摄影指导在摄影棚内讨论宣传片分镜方案" loading="lazy" width="900" height="600">
+        <div class="about-text">
+          <span class="sec-kicker">About Longda Film</span>
+          <h2 id="about-title">关于龙迖影视：把复杂的产品与技术，翻译成看得懂的画面</h2>
+          <p>龙迖影视成立于2014年，是一家以策略驱动为核心的影像制作机构。我们相信，好影像不只是好看，更要回答三个问题：品牌是谁、产品解决什么问题、观众为什么要相信。因此，每一个项目都从访谈与调研开始，而不是直接开机。</p>
+          <p>团队由导演、摄影师、灯光师、美术、剪辑师与调色师组成，长期服务于制造业、科技企业、医疗健康、教育培训与消费品牌客户。无论是三分钟的企业宣传片，还是批量交付的短视频矩阵，龙迖影视都能在统一视觉规范下完成稳定输出。</p>
+          <p>我们把拍摄现场当作协作现场：前期与客户共同确认分镜表，中期用监看与回放及时校准，后期提供多版本剪辑与配音字幕方案，让影片真正服务于市场、销售与品牌传播的不同场景。</p>
+          <ul class="pill-list">
+            <li>企业宣传片</li>
+            <li>产品广告片</li>
+            <li>短视频代运营</li>
+            <li>品牌纪录片</li>
+            <li>活动全程摄制</li>
+            <li>三维与特效包装</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="strength-grid">
+        <article class="strength-card">
+          <div class="strength-icon">策</div>
+          <h3>策划先行</h3>
+          <p>先做品牌访谈与传播目标拆解，再确定影片结构与时长，避免"拍得漂亮却讲不清"。</p>
+        </article>
+        <article class="strength-card">
+          <div class="strength-icon">摄</div>
+          <h3>专业摄制</h3>
+          <p>电影级机身、定焦镜头组与专业灯光配置，支持棚拍、外景与复杂工业场景拍摄。</p>
+        </article>
+        <article class="strength-card">
+          <div class="strength-icon">剪</div>
+          <h3>高效后期</h3>
+          <p>剪辑、调色、配音、字幕、包装一体化推进，里程碑式交付，节点透明可查。</p>
+        </article>
+        <article class="strength-card">
+          <div class="strength-icon">传</div>
+          <h3>传播适配</h3>
+          <p>同一素材拆分为横屏、竖屏与短版本，覆盖官网、展会、社交平台与投放渠道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Services</span>
+        <h2 id="services-title">龙迖影视的影像服务矩阵</h2>
+        <p>从一条影片到一套内容体系，按品牌阶段与实际预算选择适配的拍摄与制作方案。</p>
+      </div>
+
+      <div class="search-wrap">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="search" id="serviceSearch" placeholder="搜索服务类型，如：宣传片、短视频" aria-label="搜索影像服务">
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="服务分类筛选">
+        <button class="chip active" data-filter="all">全部服务</button>
+        <button class="chip" data-filter="film">影片制作</button>
+        <button class="chip" data-filter="social">短视频</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="event">活动摄制</button>
+      </div>
+
+      <div class="service-grid" id="serviceGrid">
+
+        <article class="service-card" data-cat="film" data-keywords="企业宣传片 品牌形象片 影片">
+          <img src="https://images.unsplash.com/photo-1515894347712-4d5d8c2a3a6b?auto=format&fit=crop&w=700&q=80" alt="龙迖影视团队为企业拍摄品牌形象宣传片的现场画面" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">影片制作</span>
+            <h3>企业宣传片</h3>
+            <p>围绕企业实力、产品优势与文化气质，完成从脚本策划到成片交付的一体化制作，适用于官网首页、招商路演与展会播放。</p>
+            <div class="service-foot">
+              <span>周期约 3–6 周</span>
+              <button class="like-btn" type="button" data-likes="128">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="film" data-keywords="广告片 产品片 Tvc 商业">
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=700&q=80" alt="龙迖影视在摄影棚中布光拍摄产品广告片特写镜头" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">影片制作</span>
+            <h3>产品广告片</h3>
+            <p>以产品卖点为核心组织视觉语言，通过场景化演示、微距细节与节奏剪辑，强化记忆点与转化力，适合新品上市与电商主图视频。</p>
+            <div class="service-foot">
+              <span>周期约 2–4 周</span>
+              <button class="like-btn" type="button" data-likes="96">♡ <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="social" data-keywords="短视频 代运营 抖音 账号 矩阵">
+          <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=700&q=80" alt="龙迖影视短视频团队为品牌账号批量拍摄竖屏内容" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">短视频</span>
+            <h3>短视频代运营</h3>
+            <p>按月提供选题、脚本、拍摄与剪辑的全流程内容生产，围绕账号定位搭建选题库，稳定输出竖屏内容与可复用的拍摄模板。</p>
+            <div class="service-foot">
+              <span>按月合作</span>
+              <button class="like-btn" type="button" data-likes="174">♡ <b>174</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="doc" data-keywords="纪录片 人物 故事 工厂">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="龙迖影视拍摄团队在工厂车间记录品牌纪录片人物故事" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">纪录片</span>
+            <h3>品牌纪录片</h3>
+            <p>用真实人物与长期跟踪的方式，讲述企业的工艺传承、研发过程与员工故事，形成具备信任度的深度内容资产。</p>
+            <div class="service-foot">
+              <span>周期约 6–10 周</span>
+              <button class="like-btn" type="button" data-likes="82">♡ <b>82</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="event" data-keywords="活动 直播 会议 拍摄 峰会">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=700&q=80" alt="龙迖影视多机位拍摄企业峰会与发布会现场" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">活动摄制</span>
+            <h3>活动与发布会摄制</h3>
+            <p>多机位记录峰会、发布会与年会现场，当天提供快剪版本，配合直播导播与照片跟拍，兼顾现场大屏与后续传播需求。</p>
+            <div class="service-foot">
+              <span>当周交付</span>
+              <button class="like-btn" type="button" data-likes="65">♡ <b>65</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card" data-cat="film" data-keywords="三维 特效 动画 包装 可视化">
+          <img src="https://images.unsplash.com/photo-1626544827763-d516dce335e2?auto=format&fit=crop&w=700&q=80" alt="龙迖影视后期团队制作三维动画与特效包装画面" loading="lazy" width="700" height="440">
+          <div class="service-body">
+            <span class="badge">影片制作</span>
+            <h3>三维与特效包装</h3>
+            <p>为复杂产品结构、技术流程与数据成果提供三维可视化表现，配合动态字幕与视觉包装，提升科技类影片的信息密度与观感。</p>
+            <div class="service-foot">
+              <span>按项目评估</span>
+              <button class="like-btn" type="button" data-likes="58">♡ <b>58</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影像服务，换个关键词试试，或直接联系我们获取推荐方案。</p>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section id="cases" class="alt-bg" aria-labelledby="cases-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Selected Works</span>
+        <h2 id="cases-title">龙迖影视代表作品案例</h2>
+        <p>不同行业、不同传播目标下的影像实践，每一条影片都服务于一个明确的沟通目的。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80" alt="龙迖影视为智能制造企业制作的宣传片生产线镜头" loading="lazy" width="600" height="750">
+          <div class="case-info"><h3>智能工厂形象片</h3><span>制造业 · 4分12秒</span></div>
+        </article>
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="龙迖影视拍摄消费品牌新品广告片的产品特写" loading="lazy" width="600" height="750">
+          <div class="case-info"><h3>新品上市广告片</h3><span>消费品牌 · 30秒竖屏</span></div>
+        </article>
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="龙迖影视记录科技公司团队协作的纪录片场景" loading="lazy" width="600" height="750">
+          <div class="case-info"><h3>研发团队纪录片</h3><span>科技企业 · 8分30秒</span></div>
+        </article>
+        <article class="case-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="龙迖影视拍摄教育机构课堂影像与师生互动画面" loading="lazy" width="600" height="750">
+          <div class="case-info"><h3>教育机构品牌片</h3><span>教育培训 · 2分40秒</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Workflow</span>
+        <h2 id="process-title">龙迖影视的五步制作流程</h2>
+        <p>清晰的分工与节点，让每一次拍摄都可预期、可追溯、可复用。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="step-dot">01</div>
+          <h3>需求沟通</h3>
+          <p>明确传播目标、受众与使用场景，确定影片类型与预算范围。</p>
+        </div>
+        <div class="step">
+          <div class="step-dot">02</div>
+          <h3>策划脚本</h3>
+          <p>输出创意方向、解说词与分镜脚本，确认后再进入执行。</p>
+        </div>
+        <div class="step">
+          <div class="step-dot">03</div>
+          <h3>筹备勘景</h3>
+          <p>组建摄制组、勘选场景、准备器材与演员，完成拍摄日程表。</p>
+        </div>
+        <div class="step">
+          <div class="step-dot">04</div>
+          <h3>现场拍摄</h3>
+          <p>按分镜执行拍摄，现场回放确认，杜绝漏拍与返工风险。</p>
+        </div>
+        <div class="step">
+          <div class="step-dot">05</div>
+          <h3>后期交付</h3>
+          <p>剪辑调色配音包装，多版本输出并提供素材归档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight -->
+  <section id="insight" class="alt-bg" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Insight</span>
+        <h2 id="insight-title">影视制作行业观察与拍摄指南</h2>
+        <p>来自龙迖影视一线项目经验的方法与判断，帮助你少走弯路。</p>
+      </div>
+      <div class="article-list" id="articleList">
+
+        <article class="article-card">
+          <div class="article-meta">拍摄指南 · 2026/12/03</div>
+          <h3>企业宣传片预算怎么分配才合理？</h3>
+          <p>多数品牌在第一次做企业宣传片时，会把注意力集中在器材上。实际上，预算中真正决定成片质量的是策划与剪辑两个环节。前期脚本决定了影片讲什么，后期剪辑决定了观众能不能看完。</p>
+          <div class="art-extra">
+            <p>经验上，一条三分钟的品牌形象片，策划与脚本约占整体预算的15%，拍摄执行约50%，后期制作约35%。当预算有限时，建议优先保证策划与后期，而非盲目追求高规格机身。镜头语言克制、信息顺序清晰，往往比炫技更有说服力。</p>
+          </div>
+          <div class="article-actions">
+            <button class="art-btn save-btn" type="button">☆ 收藏</button>
+            <button class="art-btn like-btn" type="button" data-likes="42">♡ <b>42</b></button>
+            <button class="more-btn" type="button">展开更多内容</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-meta">短视频运营 · 2026/11/26</div>
+          <h3>短视频代运营中，拍摄效率如何提升</h3>
+          <p>批量生产短视频最大的难点不是创意，而是效率。当账号需要每周更新多条内容时，拍摄现场的组织水平直接决定成本。龙迖影视总结了三点可行的做法。</p>
+          <div class="art-extra">
+            <p>第一，按场景而非按单条视频排片，同一套布光与机位可复用于多条选题；第二，提前完成脚本与镜头表，现场只做执行与微调；第三，建立可复用的片头、字幕模板与调色预设，让后期产能线性放大。这三项配合，通常可以把单条内容的制作成本降低三成以上。</p>
+          </div>
+          <div class="article-actions">
+            <button class="art-btn save-btn" type="button">☆ 收藏</button>
+            <button class="art-btn like-btn" type="button" data-likes="37">♡ <b>37</b></button>
+            <button class="more-btn" type="button">展开更多内容</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-meta">工业影像 · 2026/11/15</div>
+          <h3>制造业宣传片如何拍出技术可信度</h3>
+          <p>制造业客户的观众往往是专业采购与经销商，他们对"漂亮空镜"兴趣有限，更看重工艺过程是否真实、设备是否先进、质量体系是否完善。因此拍摄前必须完成工艺梳理。</p>
+          <div class="art-extra">
+            <p>龙迖影视在拍摄工业场景时，通常会与客户技术负责人共同确认拍摄顺序，把关键工序、检测环节与成品细节纳入镜头表。灯光上使用大功率灯具保证车间明暗可控，后期用动态字幕标注参数。真实、准确、有细节的影像，比任何形容词都更有说服力。</p>
+          </div>
+          <div class="article-actions">
+            <button class="art-btn save-btn" type="button">☆ 收藏</button>
+            <button class="art-btn like-btn" type="button" data-likes="29">♡ <b>29</b></button>
+            <button class="more-btn" type="button">展开更多内容</button>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-meta">成片质量 · 2026/11/04</div>
+          <h3>一条影片，多个版本：素材复用的正确姿势</h3>
+          <p>同一个项目往往需要横屏版本、竖屏版本、十五秒快剪与展会循环播放版本。这要求在现场拍摄时就为多次剪辑预留素材，而不是等后期再想办法补救。</p>
+          <div class="art-extra">
+            <p>具体做法是在拍摄单中加入安全构图要求：主体位置兼顾横竖裁切，关键动作多拍几条不同节奏，访谈段落除正机位外补拍手部与设备细节，方便后期做信息叠加。龙迖影视在交付时通常同时提供多种时长与比例的版本，让一条素材覆盖更多传播场景。</p>
+          </div>
+          <div class="article-actions">
+            <button class="art-btn save-btn" type="button">☆ 收藏</button>
+            <button class="art-btn like-btn" type="button" data-likes="24">♡ <b>24</b></button>
+            <button class="more-btn" type="button">展开更多内容</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于龙迖影视的常见问题</h2>
+        <p>合作前最常被问到的问题，我们一次性说清楚。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条宣传片从沟通到交付需要多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规企业宣传片周期约3至6周，其中策划脚本1至2周、筹备勘景1周、拍摄1至2天、后期2至3周。如遇紧急项目，龙迖影视可提供加急排期，但需要提前确认脚本以保证成片质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄设备与团队如何配置？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>根据项目规模配置摄影机、定焦与变焦镜头组、专业灯光、收音与轨道设备。团队通常包含导演、摄影师、灯光师、录音师与制片，小型项目可精简为双人拍摄单元，确保成本可控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前我们需要准备什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议提前准备企业介绍材料、产品参数、希望在影片中出现的画面与人物名单，以及使用场景说明。若涉及工厂或实验室拍摄，请提前确认安全规范与陪同人员，以保证拍摄顺利进行。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后期修改次数如何约定？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常包含两轮成片修改：第一轮针对结构与节奏，第二轮针对字幕配音与细节调整。龙迖影视在脚本与分镜确认阶段会与客户充分沟通，从源头上减少后期大幅调整的可能。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频代运营的最短合作周期是多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议以季度为最小合作单位。内容积累需要时间，连续输出才能形成账号识别度。龙迖影视会在合作首月完成账号定位与选题库搭建，随后按周推进拍摄与发布。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">有影像需求？让龙迖影视来做第一次方案沟通</h2>
+          <p>留下联系方式与项目简要说明，我们将在两个工作日内提供拍摄思路、时间安排与预算区间建议，帮助你判断该拍什么、先拍什么。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="text" name="name" id="formName" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="tel" name="phone" id="formPhone" placeholder="联系电话或邮箱" aria-label="联系电话或邮箱" required>
+          <input type="text" name="brief" id="formBrief" placeholder="简要说明拍摄需求（选填）" aria-label="拍摄需求说明">
+          <button type="submit">提交需求，获取方案建议</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>龙迖影视</h4>
+        <p>龙迖影视是一站式品牌影像服务机构，专注企业宣传片拍摄、广告片制作、短视频代运营与纪录片创作，以策划先行、专业摄制与高效后期，为品牌积累可长期使用的影像资产。</p>
+      </div>
+      <div>
+        <h4>影像服务</h4>
+        <ul class="footer-links">
+          <li><a href="#services">企业宣传片拍摄</a></li>
+          <li><a href="#services">产品广告片制作</a></li>
+          <li><a href="#services">短视频代运营</a></li>
+          <li><a href="#services">品牌纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#cases">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-links">
+          <li>商务合作：business@longda-film.example</li>
+          <li>项目咨询：400-800-0000</li>
+          <li>工作时间：周一至周六 9:00–19:00</li>
+          <li><a href="#contact">在线提交需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 龙迖影视 · 品牌影像全案服务 | 企业宣传片拍摄 · 短视频代运营 · 广告片制作
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "龙迖影视",
+  "url": "https://www.longda-film.example/",
+  "description": "龙迖影视是一站式品牌影像服务机构，专注企业宣传片拍摄、广告片制作、短视频代运营与纪录片创作。",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["企业宣传片拍摄", "广告片制作", "短视频代运营", "品牌纪录片"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-800-0000",
+    "contactType": "商务合作",
+    "email": "business@longda-film.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "龙迖影视",
+  "url": "https://www.longda-film.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.longda-film.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* Active nav highlight */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = mainNav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+
+  /* Back to top */
+  var backTop = document.getElementById('backTop');
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Service filter + search */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#serviceGrid .service-card');
+  var searchInput = document.getElementById('serviceSearch');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var countEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        countEl.textContent = base + 1;
+        btn.firstChild && (btn.firstChild.nodeValue = '♥ ');
+        showToast('已为这条内容点赞');
+      }else{
+        countEl.textContent = base;
+        btn.firstChild && (btn.firstChild.nodeValue = '♡ ');
+      }
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的阅读列表' : '已取消收藏');
+    });
+  });
+
+  /* Article expand */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var extra = card.querySelector('.art-extra');
+      var open = extra.classList.toggle('open');
+      btn.textContent = open ? '收起内容' : '展开更多内容';
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* CTA form */
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('formName').value.trim();
+    var phone = document.getElementById('formPhone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系方式，方便我们回访。';
+      return;
+    }
+    formMsg.textContent = '需求已收到，龙迖影视将在两个工作日内与您联系。';
+    showToast('提交成功，感谢关注龙迖影视');
+    ctaForm.reset();
+  });
+
+  /* Copy link helper on footer brand */
+  var footerBrand = document.querySelector('.site-footer h4');
+  if(footerBrand){
+    footerBrand.style.cursor = 'pointer';
+    footerBrand.title = '点击复制本页链接';
+    footerBrand.addEventListener('click', function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).then(function(){
+          showToast('页面链接已复制');
+        }).catch(function(){
+          showToast('请手动复制浏览器地址栏链接');
+        });
+      }else{
+        showToast('请手动复制浏览器地址栏链接');
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
